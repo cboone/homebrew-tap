@@ -26,7 +26,6 @@ class Bopca < Formula
     end
   end
 
-  depends_on :macos
   depends_on arch: :arm64
 
   def caveats
