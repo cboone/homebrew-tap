@@ -4,9 +4,7 @@ This checklist tracks the follow-up work required in source repos to move from t
 
 ## bopca
 
-- [x] Update `.goreleaser.yaml` to publish `brews` updates to `cboone/homebrew-tap` instead of `cboone/homebrew-bopca`.
-- [ ] Keep `HOMEBREW_TAP_TOKEN` as an environment secret in GitHub Actions.
-- [ ] After first release lands in this tap, archive or deprecate `cboone/homebrew-bopca`.
+Retired: the formula was removed from this tap and `cboone/bopca` is archived.
 
 ## right-round
 
